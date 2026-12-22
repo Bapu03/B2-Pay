@@ -1,0 +1,1 @@
+let toastTimer;function notice(message){const el=document.getElementById('toast');el.textContent=message;el.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.classList.remove('show'),2300)}function demoAction(name){notice(name+' is a demo placeholder. No real payment is made.')}
