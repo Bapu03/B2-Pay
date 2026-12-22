@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+  <meta name="theme-color" content="#5f259f">
+  <title>B2 Pay Demo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="demo-ribbon">DEMO SIMULATOR · NO REAL MONEY</div>
+  <header class="top">
+    <div class="profile"><div class="avatar">B</div><div><small>Welcome back</small><strong>Bapu</strong></div></div>
+    <div class="head-actions"><button aria-label="Notifications" onclick="notice('Demo notifications')">♧</button><button aria-label="Help" onclick="notice('Demo help centre')">?</button></div>
+  </header>
+  <main>
+    <section class="balance">
+      <div class="balance-head"><span>Demo wallet balance</span><span class="pill">SIMULATED</span></div>
+      <div class="amount" id="balance">₹ 12,500.00</div>
+      <div class="balance-foot"><span>Sample balance · Not linked to a bank</span><button onclick="notice('This is a sample balance only.')">View details ›</button></div>
+    </section>
+
+    <section class="panel">
+      <div class="section-title"><h2>Money transfers</h2><span>Demo only</span></div>
+      <div class="actions">
+        <button class="action" onclick="demoAction('Scan & Pay')"><span class="round">▦</span><b>Scan & Pay</b></button>
+        <button class="action" onclick="demoAction('To mobile number')"><span class="round">♙</span><b>To mobile</b></button>
+        <button class="action" onclick="demoAction('To bank account')"><span class="round">▤</span><b>To bank</b></button>
+        <button class="action" onclick="demoAction('Check balance')"><span class="round">₹</span><b>Check balance</b></button>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="section-title"><h2>Recharge & bills</h2><span>Explore ›</span></div>
+      <div class="tiles">
+        <button onclick="demoAction('Mobile recharge')"><span>▣</span>Mobile<br>recharge</button>
+        <button onclick="demoAction('Electricity')"><span>ϟ</span>Electricity<br>bill</button>
+        <button onclick="demoAction('DTH')"><span>▤</span>DTH<br>recharge</button>
+        <button onclick="demoAction('More services')"><span>•••</span>More<br>services</button>
+      </div>
+    </section>
+
+    <section class="panel history">
+      <div class="section-title"><h2>Recent activity</h2><button onclick="notice('No real transactions. Sample activity only.')">View all ›</button></div>
+      <div class="transaction"><div class="tx-icon">↗</div><div class="tx-copy"><b>Demo transfer</b><small>Sample transaction · Today</small></div><strong>− ₹250.00</strong></div>
+      <div class="transaction"><div class="tx-icon incoming">↙</div><div class="tx-copy"><b>Demo received</b><small>Sample transaction · Yesterday</small></div><strong class="green">+ ₹500.00</strong></div>
+      <p class="note">These are fictional sample entries, not bank transactions.</p>
+    </section>
+  </main>
+  <nav class="bottom">
+    <button class="selected" onclick="notice('You are on Home')"><span>⌂</span>Home</button>
+    <button onclick="demoAction('History')"><span>◷</span>History</button>
+    <button onclick="demoAction('Scan')"><span>▦</span>Scan</button>
+    <button onclick="demoAction('Profile')"><span>♙</span>Profile</button>
+  </nav>
+  <div id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
